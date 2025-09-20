@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SalesMind AI Module 3</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .feature-card {
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      cursor: pointer;
+    }
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gradient-to-b from-white to-gray-50 flex flex-col items-center">
+  <!-- Hero Section -->
+  <section class="w-full text-center py-20 px-6">
+    <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6">
+      SalesMind AI Module 3
+    </h1>
+    <p class="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+      AI-Powered Sales Capability Diagnosis & Development. Unlock precise assessments, immersive training, and personalized growth plans.
+    </p>
+  </section>
+
+  <!-- Features Section with Local PNG Icons -->
+  <section class="grid md:grid-cols-3 gap-8 max-w-6xl px-6 py-16">
+    <div class="shadow-xl rounded-2xl bg-white p-6 text-center feature-card block">
+      <img src="assessment.png" alt="Sales Capability Assessment" class="w-16 h-16 mx-auto mb-4" />
+      <h3 class="text-xl font-semibold mb-2">Sales Capability Assessment</h3>
+      <p class="text-gray-600 text-sm">
+        Multi-dimensional evaluation across 7 core sales capability dimensions using Covestro’s model.
+      </p>
+    </div>
+
+    <div class="shadow-xl rounded-2xl bg-white p-6 text-center feature-card block">
+      <img src="training.png" alt="Simulation Training" class="w-16 h-16 mx-auto mb-4" />
+      <h3 class="text-xl font-semibold mb-2">Simulation Training</h3>
+      <p class="text-gray-600 text-sm">
+        Dynamic dialogues, multi-role interactions, and feedback-driven practice for real-world readiness.
+      </p>
+    </div>
+
+    <div class="shadow-xl rounded-2xl bg-white p-6 text-center feature-card block">
+      <img src="planning.png" alt="Personalized Planning" class="w-16 h-16 mx-auto mb-4" />
+      <h3 class="text-xl font-semibold mb-2">Personalized Planning</h3>
+      <p class="text-gray-600 text-sm">
+        Tailored recommendations, radar charts, and phased growth paths for continuous development.
+      </p>
+    </div>
+  </section>
+
+  <!-- Conversion Section -->
+  <section class="bg-blue-600 w-full py-16 text-center text-white">
+    <h2 class="text-3xl md:text-4xl font-bold mb-6">
+      Transform Your Sales Team with AI
+    </h2>
+    <p class="text-lg max-w-2xl mx-auto mb-8">
+      Join industry leaders leveraging SalesMind AI to enhance performance metrics,
+      training efficiency, and strategic sales growth.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer class="w-full text-center py-8 text-gray-500 text-sm">
+    © <script>document.write(new Date().getFullYear())</script> SalesMind AI. All rights reserved.
+  </footer>
+</body>
+</html>
